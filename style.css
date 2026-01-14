@@ -1,0 +1,111 @@
+body{
+    font-family: "Poppins", sans-serif;
+    margin: 0px;
+    padding: 0px;
+}
+
+h1{
+    font-size: 60px;
+    font-weight: 650;
+}
+.name{
+  color: orange;
+}
+h2{
+  font-size: 50px;
+}
+h3{
+  font-size: 25px;
+}
+h4{
+  font-size: 20px;
+}
+.me{
+  font-size: 40px;
+}
+.hire{
+  padding-bottom: 5px;
+}
+p{
+  color: dimgray;
+}
+.half-width{
+  width: 40%;
+  float: left;
+  margin: 2%;
+  padding: 2%;
+}
+.half-width img{
+  width: 100%;
+}
+.top-bg{
+  background-image: url(image/top-banner.png);
+  background-repeat: no-repeat;
+}
+.link-button{
+  text-decoration: none;
+  background-image: linear-gradient(45deg, lightsalmon, tomato);
+  padding: 10px 20px;
+  border-radius: 5px;
+  color: white;
+  font-weight: 700;
+}
+.first{
+  padding-bottom: 10px;
+}
+section{
+  height: 500px;
+  padding-bottom: 150px;
+}
+.dream-area{
+  padding-bottom: 500px;
+}
+.experience{
+  margin: 2%;
+  padding: 2%;
+  padding-bottom: 150px;
+  background-image: url(Image/exp-bg.png);
+  background-repeat: no-repeat;
+  background-position: left;
+  margin: 0px;
+}
+.exp-card{
+  width: 40%;
+  float: left;
+  margin: 2%;
+  padding: 2%;
+}
+.exphead{
+  color: orange;
+}
+.dream-area{
+  background-image: url(Image/dream-bg.png);
+  background-repeat: no-repeat;
+  background-position: left;
+  background-position: right;
+}
+.single-exp{
+  box-shadow: 10px 10px 40px gray;
+  border-radius: 3%;
+  height: 80%;
+  background-color: white;
+}
+#full-stack{
+  border-left: 7px solid;
+  border-image: linear-gradient(180deg, lightsalmon, tomato);
+  border-image-slice: 1;
+}
+#baby-web{
+  border-left: 7px solid;
+  border-image: linear-gradient(180deg, blue, cyan);
+  border-image-slice: 1;
+}
+footer{
+  text-align: center;
+}
+
+
+
+
+
+
